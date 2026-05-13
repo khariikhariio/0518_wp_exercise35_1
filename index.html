@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <div id="properties"></div>
+    <div id="object"></div>
+
+    <script>
+        var Person = {
+            firstName : "Tony",
+            lastName  : "Lee",
+            age       : 50,
+            eyeColor  : "Blue"
+        };
+
+        var props = Object.keys(Person);
+        document.getElementById('properties').innerText = "Properties: " + props.join(', ');
+
+        delete Person.age;
+
+        document.getElementById('object').innerText = "Object after deleting age: " + JSON.stringify(Person);
+    </script>
+</body>
+</html>
